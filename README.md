@@ -8,7 +8,7 @@ An enhanced solarized light theme for Visual Studio Code.
 > Recommend using [Maple Mono](https://github.com/subframe7536/maple-font) font.
 
 <div align="center">
-<img src="resources/screenshot.jpg" alt="Solarized Light Enhanced" width="450" />
+<img src="https://raw.githubusercontent.com/imkasen/vscode-solarized-light-enhanced/refs/heads/main/resources/screenshot.jpg" alt="Solarized Light Enhanced" width="450" />
 </div>
 
 ## Inspired By

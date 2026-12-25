@@ -3,7 +3,7 @@
   "displayName": "Solarized Light Enhanced",
   "description": "An enhanced solarized light theme for Visual Studio Code.",
   "publisher": "imkasen",
-  "version": "0.6.3",
+  "version": "0.7.0",
   "license": "MIT",
   "engines": {
     "vscode": "^1.93.0"
@@ -16,12 +16,28 @@
     "solarized",
     "solarized light"
   ],
-  "icon": "icon.jpg",
+  "icon": "icon.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/imkasen/vscode-solarized-light-enhanced"
   },
   "homepage": "https://github.com/imkasen/vscode-solarized-light-enhanced",
+  "packageManager": "pnpm@12.15.0",
+  "scripts": {
+    "check": "biome ci .",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@vscode/vsce": "4.1.1"
+  },
+  "files": [
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "icon.png",
+    "themes/solarized-light-enhanced-color-theme.json"
+  ],
   "contributes": {
     "themes": [
       {

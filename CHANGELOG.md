@@ -1,5 +1,12 @@
 # Change Log
 
+## Version 0.7.0
+
+- Update extension icon to PNG and refine package files configuration.
+- Switch package management to pnpm and code formatting/linting to Biome.
+- Upgrade GitHub Action release workflow and add release tag version validation.
+- Allow `@vscode/vsce-sign` build script in pnpm configuration.
+
 ## Version 0.6.3
 
 - Update markdown code block language tag.

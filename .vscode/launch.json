@@ -13,7 +13,8 @@
         "--extensionDevelopmentPath=${workspaceFolder}",
         "--disable-extension=ms-python.pylint",
         "--disable-extension=charliermarsh.ruff",
-        "--disable-extension=davidanson.vscode-markdownlint"
+        "--disable-extension=davidanson.vscode-markdownlint",
+        "--disable-extension=tencent-cloud.coding-copilot"
       ]
     }
   ]
